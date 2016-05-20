@@ -1,11 +1,11 @@
 <center>[[File:skin2.png]]</center>
-<center><font size="4">'''Bienvenue dans le Wiki Manjaro !'''</font size></center>
+<center>'''Bienvenue dans le Wiki Manjaro !'''</center>
 
 
 {{Center|{{Contents|{{Languages}}}}}}
 
 
-= Pour commencer =
+= Pour débuter =
 
 <div style="float: left; width: 50%">
 <font size="3">'''Vue d'ensemble''' </font size>
