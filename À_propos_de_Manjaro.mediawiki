@@ -1,4 +1,4 @@
-<u>[[Page_Principale|Retour à l'accueil]]</u>
+<u>[[home|Retour à l'accueil]]</u>
 
 :<blockquote><font size="4">''Manjaro Linux se destine à la fois aux débutants et aux utilisateurs avancés. Elle comporte des outils graphiques et des scripts qui rendent la vie plus facile. Manjaro prend en charge la technologie Optimus de NVIDIA sans intervention de votre part ("out of the box")' '''Philip Müller - Manjaro Developer'''</font size></blockquote>
 
