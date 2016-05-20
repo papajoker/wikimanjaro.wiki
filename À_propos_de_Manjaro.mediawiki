@@ -1,0 +1,76 @@
+<u>[[Page_Principale|Retour à l'accueil]]</u>
+
+:<blockquote><font size="4">''Manjaro Linux se destine à la fois aux débutants et aux utilisateurs avancés. Elle comporte des outils graphiques et des scripts qui rendent la vie plus facile. Manjaro prend en charge la technologie Optimus de NVIDIA sans intervention de votre part ("out of the box")' '''Philip Müller - Manjaro Developer'''</font size></blockquote>
+
+= Présentation =
+
+[[File:BigManjaroIcon.png|left|90px]]
+
+'''Manjaro''' est une distribution Linux conviviale, basée sur le [http://fr.wikipedia.org/wiki/Arch_Linux système d'exploitation indépendant Arch]. Au sein de la communauté Linux, Arch est connue comme étant une distribution exceptionnellement rapide, puissante et légère qui permet l'accès aux toutes dernières versions des logiciels disponibles. Cependant, Arch se destine à des utilisateurs avancés, intéressés par l'aspect technique du système. En tant que telle, on la considère généralement comme étant hors de portée de celles et ceux qui manqueraient des connaissances techniques (ou de la persévérance) nécessaires.
+
+Développé en Autriche, en France et en Allemagne, Manjaro combine l'ensemble des avantages d'Arch avec une approche centrée sur la convivialité et l'accessibilité. Disponible à la fois en version 32 et 64 bits, Manjaro convient tant aux débutants qu'aux utilisateurs avancés. Pour les débutants, Manjaro offre un installeur convivial et le système est conçu de façon à ce que tout fonctionne directement, sans intervention de votre part ("out of the box"). Manjaro comporte notamment :
+
+* un environnement de bureau pré-installé
+* des applications graphiques  pré-installées permettant une installation aisée de nouveaux logiciels ainsi que la mise à jour du système
+* des codecs multimédias pré-installés 
+* les logiciels les plus courants, comme Skype, Firefox et LibreOffice.
+
+'''Pour les utilisateurs plus avancés - et plus aventureux -''' Manjaro permet également une grande configurabilité et une grande versatilité qui permettent de la modeler et de l'adapter à vos goûts et besoins personnels. De plus, est également disponible une "net-edition" minimaliste en versions 32 et 64 bits. Dénuée de toute logiciel pré-installé, cette version permet une installation de base sur laquelle bâtir votre propre système : en démarrant depuis une ligne de commandes, vous êtes complètement libre de choisir votre propre gestionnaire de connexion, bureau, pilotes matériel, logiciels, etc.
+
+
+= Caractéristiques =
+
+Manjaro partage avec Arch un grand nombre d'aspects, dont :
+
+* la rapidité, la puissance et l'efficacité
+* l'accès aux toutes dernières versions des logiciels
+* un modèle de développement en publication continue '''[[Modèle_de_développement_'Rolling_Release'|rolling release]]''' qui fournit le système le plus à jour possible sans avoir besoin d'installer manuellement les nouvelles versions des logiciels
+* l'accès au '''[[Dépôt AUR (Arch User Repository)|dépôt Arch contributif (AUR)]].'''
+
+
+Cependant, Manjaro est fière de proposer également toute une série d'éléments qui lui sont propres, comme par exemple :
+
+* une procédure d'installation simplifiée et conviviale
+* l'autodétection du matériel de votre ordinateur (par exemple, votre carte graphique)
+* l'installation automatique des logiciels nécessaires à votre système (par exemple, les pilotes de votre carte graphique)
+* ses propres dépôts de logiciels qui assurent que les paquets soient pleinement stables et testés avant d'être installés sur votre ordinateur
+* l'installation et l'utilisation aisées de plusieurs versions du noyau '''[[Noyaux Manjaro: Guide français|Voir ici]].''' 
+
+
+<center>[[file:xfce.png]]</center>
+
+= Plus d'infos =
+
+* La page consacrée à Manjaro sur [http://distrowatch.com/table.php?distribution=manjaro| Distrowatch.com]  (en Anglais)
+
+
+= L'équipe de développement de Manjaro =
+
+
+=== Noyau de l'équipe ===
+
+'''Roland Singer''' -  Chef du projet, designer, développeur, développeur Web, empaqueteur
+
+'''Guillaume Benoit''' - Maintenance du serveur, empaqueteur, modérateur
+ 
+'''Philip Müller''' - Manager des serveurs miroirs, empaqueteur, développeur, développeur Web
+
+  
+=== Équipe du site Web et de l'artwork ===
+
+'''Tillman Ebert''' - Développeur Web, consultant Web, designer
+
+'''Wlad Meixner''' - Développeur Web, consultant web
+
+
+=== Forum, communauté, support ===
+
+'''Allesandro Calo''' -  communauté, forum, site web
+ 
+'''Carl Duff''' - communauté, wiki, documentation
+
+[[About Manjaro|Page originale du wiki anglais]]
+
+<u>[[Page_Principale|Retour à l'accueil]]</u>
+[[Category:Présentation]]
+[[Category:Français]]
