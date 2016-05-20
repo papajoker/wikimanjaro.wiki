@@ -265,9 +265,6 @@ Yaourt fournit aussi une commande plutôt pratique pour savoir où on en est de 
 
  yaourt --stats
 
-=== Et Packer ? ===
-
-Packer fournit les mêmes fonctions que Yaourt, sauf celles pour désinstaller, le développeur de Packer considérant que cette tache peut-être effectuée par Pacman.
 
 === Installation manuelle en console ===
 Sans yaourt, cette procédure nécessite l'installation des paquets {{ic|base-devel}} et {{ic|git}}.
